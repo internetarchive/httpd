@@ -1,5 +1,3 @@
-/* eslint-disable no-console, no-use-before-define */
-
 import { serveDir } from 'https://deno.land/std/http/file_server.ts'
 
 
